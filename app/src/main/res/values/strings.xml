@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">RegistroApp</string>
+
+    <!-- Textos para activity_main.xml -->
+    <string name="create_account_title">Crear una Cuenta</string>
+    <string name="username_hint">Nombre de usuario</string>
+    <string name="email_hint">Correo electrónico</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="register_button">Registrarse</string>
+    <string name="registered_users_title">Usuarios Registrados:</string>
+
+    <!-- Mensajes para la lógica en MainActivity.kt -->
+    <string name="user_registered_success">Usuario %1$s registrado con éxito</string>
+    <string name="fill_all_fields_error">Por favor, llena todos los campos</string>
+</resources>
+
